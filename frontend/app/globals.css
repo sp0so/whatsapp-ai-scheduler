@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --color-paper: #fcfcfa;
+  --color-stone: #f3f5f0;
+  --color-ink: #141b29;
+  --color-muted: #4b5563;
+  --color-border: #dfe3da;
+
+  --color-emerald: #0b7d4a;
+  --color-emerald-hover: #09663c;
+  --color-emerald-tint: #dcfce7;
+
+  --color-coral: #ea580c;
+  --color-coral-hover: #c2410c;
+  --color-coral-tint: #ffedd5;
+
+  --color-cobalt: #2563eb;
+  --color-cobalt-tint: #dbeafe;
+
+  --color-amber: #d97706;
+  --color-amber-tint: #fef3c7;
+
+  --color-rose: #dc2626;
+  --color-rose-tint: #fee2e2;
+}
+
+@theme inline {
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --font-display: var(--font-display), system-ui, sans-serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-cobalt);
+  outline-offset: 2px;
+}

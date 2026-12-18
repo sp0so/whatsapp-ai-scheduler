@@ -15,7 +15,9 @@
 
 # next.js
 /.next/
+/frontend/.next/
 /out/
+/frontend/out/
 
 # production
 /build
@@ -42,3 +44,8 @@ next-env.d.ts
 
 # documents
 PRD.md
+docs/PRD.md
+SRS.md
+docs/SRS.md
+DESIGN.md
+PRODUCT.md
